@@ -120,23 +120,16 @@ footer {
     margin-top: 2rem;
 }
 
-@media (max-width: 768px) {
-    .header {
-        flex-direction: column;
-        gap: 0.5rem;
-        padding: 0.8rem;
-    }
-    .hero h2 {
-        font-size: 1.8rem;
-    }
+/* Адаптация для планшетов и выше */
+@media (min-width: 768px) {
     .portfolio-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* ===== Адаптация для планшетов ===== */
-@media (min-width: 768px) and (max-width: 1024px) {
+/* Адаптация для десктопов */
+@media (min-width: 1024px) {
     .portfolio-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 }
