@@ -120,10 +120,51 @@ footer {
     margin-top: 2rem;
 }
 
-/* Адаптация для планшетов и выше */
-@media (min-width: 768px) {
-    .portfolio-grid {
-        grid-template-columns: repeat(2, 1fr);
+/* ===== Контактный футер ===== */
+.contact-footer {
+    text-align: center;
+    padding: 2rem 5%;
+    margin-top: 2rem;
+    border-top: 1px solid #ddd;
+    background: #f9f9f9;
+}
+
+.contact-footer h3 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.contact-info a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .contact-info {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.8rem;
+    }
+    .hero h2 {
+        font-size: 1.8rem;
     }
 }
 
